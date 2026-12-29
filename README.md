@@ -1,51 +1,35 @@
-# Smart Waste Management System
+# AI Smart Waste Management System
 
 ## Overview
-
-The Smart Waste Management System is an AI and IoT-based project that helps improve waste collection by monitoring the fill level of waste bins. It aims to optimize waste collection schedules, reduce unnecessary trips, and promote cleaner, smarter cities.
+A prototype that predicts how full a waste bin is, to help plan timely collection.
 
 ## Features
+* Predicts the bin fill level (%)
+* Alerts when the predicted level is above 80%
+* Simple input form
 
-* Real-time waste bin monitoring
-* AI-based waste management
-* User-friendly interface
-* Efficient waste collection planning
+## Inputs
+* Previous bin fill level (%)
+* People count
+* Temperature (°C)
 
 ## Technologies Used
-
 * Python
+* Streamlit
+* Pandas
+* NumPy
+* Scikit-learn (Random Forest Regressor)
 * HTML
 * CSS
-* JavaScript
-* Microsoft Azure
-* IoT Concepts
 
-## Deployment link
-https://smartwastemanagement-yochi4etkgaxkhrfktqstg.streamlit.app/
-
+## Dataset
+A small sample dataset of 10 records, written in the code.
 
 ## How to Run
+```
+pip install -r requirements.txt
+streamlit run smart_waste_management_project.py
+```
 
-1. Clone the repository.
-2. Install the required dependencies using:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Run the application:
-
-   ```bash
-   python app.py
-   ```
-4. Open the application in your web browser.
-
-## Future Enhancements
-
-* IoT sensor integration
-* Cloud-based real-time monitoring
-* AI-powered waste collection route optimization
-* Mobile application support
-
-## Author
-
-**Harika Veduru**
+## Deployment Link
+https://smartwastemanagement-yochi4etkgaxkhrfktqstg.streamlit.app/
