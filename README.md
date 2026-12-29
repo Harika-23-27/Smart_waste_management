@@ -15,19 +15,21 @@ A prototype that predicts how full a waste bin is, to help plan timely collectio
 
 ## Technologies Used
 * Python
+* Streamlit
 * Pandas
 * NumPy
 * Scikit-learn (Random Forest Regressor)
-* HTML, CSS, JavaScript
-* Google Colab
+* HTML
+* CSS
 
 ## Dataset
 A small sample dataset of 10 records, written in the code.
 
 ## How to Run
-1. Open the .ipynb file in Google Colab.
-2. Upload smart-waste-management.jpg (background image).
-3. Run all cells and enter the values in the form.
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
 
 ## Deployment Link
 https://smartwastemanagement-yochi4etkgaxkhrfktqstg.streamlit.app/
