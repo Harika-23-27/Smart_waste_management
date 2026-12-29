@@ -305,3 +305,4 @@ with st.container():
             st.error(f"⚠ Predicted Fill Level: {result}% – Immediate waste collection required!")
         else:
             st.success(f"✅ Predicted Fill Level: {result}% – Bin status normal.")
+            st.markdown("<style>.stButton button p {color: white;}</style>", unsafe_allow_html=True)
